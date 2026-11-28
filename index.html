@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aquarium Love</title>
+<link rel="icon" href="img/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Fraunces:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<section class="screen on" id="cover"><canvas id="tank"></canvas><h1 class="ct">Little Love Goodie</h1><button class="cta" id="go">Tap the bowl</button></section>
+<section class="screen" id="app"><div id="sc">
+  <div class="sec" id="hero"><h1 id="ttl"></h1><p id="sub"></p></div>
+  <div class="sec"><h2>Pond</h2><p>Drag the photos around. Tap one to read its story.</p><div class="pondwrap" id="pw"><canvas id="pond"></canvas></div></div>
+  <div class="sec"><h2>Letter</h2><p>Tap the envelope to open it.</p>
+    <div class="env" id="env"><div class="back"></div><div class="paper">For you ♥</div><div class="pk fl"></div><div class="pk fr"></div><div class="pk fb"></div><div class="flap"></div><div class="seal">♥</div></div>
+    <div id="letterbox"><div class="note"><h3 id="lt"></h3><div id="lb"></div></div></div></div>
+  <div class="sec"><h2>Photos</h2><p>Swipe the top photo to see the next one.</p><div class="stack" id="stack"></div></div>
+  <div class="sec"><h2>Bouquet</h2><p>Tap the little note tucked in the flowers.</p>
+    <div class="bqw"><svg viewBox="0 0 200 250"><g id="flw"></g><path d="M55 140 L100 240 L145 140Z" fill="#d9b88a"/><path d="M55 140 L100 240 L78 150Z" fill="#c29a6b"/><path d="M88 168 Q100 180 112 168 L120 190 Q100 200 80 190Z" fill="#e8468c"/><path d="M80 190 L62 218 L78 212 L86 226 L94 196Z M120 190 L138 218 L122 212 L114 226 L106 196Z" fill="#e8468c"/></svg>
+    <button class="tuck" id="tuck" aria-label="Open the bouquet note"><span class="tuck-icon">♥</span><span class="tuck-label">a little note</span></button></div></div>
+  <div class="sec"><h2>Memories</h2><div id="songs"></div><div class="card"><h3>Memory map</h3><div class="map" id="map"></div></div></div>
+</div>
+<div class="modal" id="m1"><div class="sheet"><div class="big" id="mi"></div><h3 id="mt" style="margin:0 0 6px"></h3><div id="mb"></div><button class="main-btn" id="mx">Close</button></div></div>
+</section>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
